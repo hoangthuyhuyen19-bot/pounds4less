@@ -32,6 +32,18 @@ export const siteConfig: SiteConfig = {
       slug: 'money-saving',
       description: 'Money Saving Tips articles and buying advice',
     },
+    {
+      id: 'category-4',
+      name: 'Seasonal Deals',
+      slug: 'seasonal-deals',
+      description: 'Seasonal Deals articles and buying advice',
+    },
+    {
+      id: 'category-5',
+      name: 'Shopping Hacks',
+      slug: 'shopping-hacks',
+      description: 'Shopping Hacks articles and buying advice',
+    },
   ],
 };
 

@@ -33,5 +33,27 @@
       "price tracking tips",
       "seasonal sales calendar"
     ]
+  },
+  {
+    "slug": "seasonal-deals",
+    "name": "Seasonal Deals",
+    "keywords": [
+      "january sales guide",
+      "black friday real deals",
+      "seasonal sale calendar",
+      "christmas deals guide",
+      "summer sale guide"
+    ]
+  },
+  {
+    "slug": "shopping-hacks",
+    "name": "Shopping Hacks",
+    "keywords": [
+      "supermarket tricks to avoid",
+      "shelf psychology explained",
+      "loyalty scheme hacks",
+      "yellow sticker timing guide",
+      "unit price shopping hack"
+    ]
   }
 ]
