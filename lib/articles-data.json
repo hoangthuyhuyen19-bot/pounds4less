@@ -1,36 +1,38 @@
 [
   {
-    "slug": "example-review-premium-product-x",
-    "title": "Example Review: Premium Product X Hands-On Test",
-    "date": "2026-01-15",
-    "category": "reviews",
+    "slug": "cheapest-uk-supermarkets-compared",
+    "title": "Cheapest UK Supermarkets Compared: Where Your Basket Costs Less",
+    "date": "2026-12-08",
+    "category": "deal-comparisons",
     "tags": [
-      "review",
-      "example",
-      "template"
+      "supermarket",
+      "comparison",
+      "groceries",
+      "savings"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A complete example review article demonstrating the template's frontmatter fields, rating badge, price display and pinned carousel placement.",
-    "content": "# Example Review: Premium Product X Hands-On Test\n\nThis is a **pinned example article**. Articles with `pinned: true` appear in the homepage hero carousel first. Copy this file, change the frontmatter values, and you have a new published article.\n\n## Why Trust Our Reviews\n\nOur testing process covers four dimensions:\n\n- **Performance** — lab-tested under standardized conditions\n- **Build quality** — 30-day continuous use assessment\n- **Value** — compared against 5 competitors in the same price bracket\n- **Support** — warranty and after-sales responsiveness\n\n> Tip: blockquotes, tables, and lists are all styled by the built-in typography system.\n\n## Spec Comparison\n\n| Parameter | Product X | Competitor A | Competitor B |\n|-----------|-----------|--------------|--------------|\n| Weight | 1.2 kg | 1.4 kg | 0.9 kg |\n| Battery life | 12 h | 10 h | 8 h |\n| Warranty | 2 years | 1 year | 2 years |\n| Price | $299 | $349 | $259 |\n\n## Who Should Buy It\n\n**Recommended for:** enthusiasts who need top-tier performance and don't mind paying a premium.\n\n**Skip it if:** you only use it occasionally — Competitor B offers 80% of the performance at a lower price.\n\n## Verdict\n\nProduct X earns its price with excellent performance and a two-year warranty. [Check current price here](https://example.com/affiliate-link) — this is where your affiliate link goes.\n\n*Rating: 4.7/5 — update the `rating` field in frontmatter to change the star badge.*",
-    "rating": 4.7,
-    "price": "$299",
+    "author": "Pounds 4 Less Team",
+    "featuredImage": "https://images.unsplash.com/photo-1670684684445-a4504dca0bbc?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxzdXBlcm1hcmtldCUyMHNob3BwaW5nfGVufDB8MHx8fDE3OTY5MTczNjV8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The big four vs the discounters: our like-for-like basket comparison, the own-brand taste test that matters, and when the 'cheap' shop stops being cheap.",
+    "content": "# Cheapest UK Supermarkets Compared: Where Your Basket Costs Less\n\nThe price gap between UK supermarkets is now large enough to fund a family holiday over a year — but only if you match the shop to how you actually buy food.\n\n## The Basket Reality\n\nRecurring independent surveys land in the same order every year:\n\n| Tier | Supermarkets | vs. most expensive |\n|---|---|---|\n| Cheapest | Aldi, Lidl | ~25–30% cheaper basket |\n| Value middle | Asda, Tesco, Sainsbury's, Morrisons | ~15–20% cheaper |\n| Premium | Waitrose, M&S | baseline |\n\nA family spending £80/week on the big weekly shop saves **£1,000+ a year** at a discounter versus the premium tier, on identical-ish basket contents.\n\n## But the Middle Tier Fights Back\n\nThe big four's club-card pricing has genuinely closed the gap on branded goods — the gap now lives mostly in own-brand staples and fresh produce. The strategic play:\n\n- **Discounter for the weekly staples run:** own-brand everything, fresh produce, baking, store-cupboard\n- **Big four (with card) for branded goods** you're loyal to, multi-buy deals and the online top-up\n\n## The Own-Brand Taste Test That Matters\n\nBlind taste tests consistently put discounter own-brand ranges at or above big-four equivalents for staples — flour, tinned tomatoes, oats, butter, cheddar. The differences that survive testing live in: chocolate, coffee, and children's yoghurts (a famously personal jurisdiction).\n\n## When the Cheap Shop Stops Being Cheap\n\n1. **The impulse aisle** — discounters route you past snacks with industrial precision; the £1 middle-aisle haul is the budget's silent killer\n2. **The extra trip** — a second car journey to save £6 on a top-up shop is not saving £6\n3. **Unplanned list-free shops** — the discounter's small range works *for* you only when you arrive with a list\n\n## The Honest Playbook\n\nOne discounter run per week with a list, one big-four delivery for branded staples and household goods when club prices dip, and the premium tier reserved for specific items where you've genuinely tasted the difference. That's the £1,000-a-year version of this article in three sentences.\n\n---\n\n*Cover photo: Photo by Jack Lee on Unsplash*",
+    "rating": 4.5,
     "pinned": true
   },
   {
-    "slug": "example-buying-guide-first-product",
-    "title": "Example Buying Guide: How to Choose Your First Product",
-    "date": "2026-01-16",
-    "category": "guides",
+    "slug": "cheap-vs-expensive-budget-wins",
+    "title": "Cheap vs Expensive: 10 Products Where Budget Wins",
+    "date": "2026-12-09",
+    "category": "budget-buying-guides",
     "tags": [
-      "buying-guide",
-      "beginner",
-      "example"
+      "budget",
+      "value",
+      "buying guide",
+      "savings"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A walkthrough of a standard buying guide structure: needs analysis, budget tiers, feature checklist, and final recommendations.",
-    "content": "# Example Buying Guide: How to Choose Your First Product\n\nBuying guides target readers early in the purchase funnel. A proven structure:\n\n## 1. Define Your Needs\n\nAnswer three questions before comparing anything:\n\n1. **What problem are you solving?** Write it down in one sentence.\n2. **How often will you use it?** Daily use justifies a higher budget.\n3. **What's your hard budget cap?** Include accessories and consumables.\n\n## 2. Know the Three Price Tiers\n\n- **Budget ($50–100):** reliable basics, fewer convenience features\n- **Mid-range ($100–300):** best value for most buyers\n- **Premium ($300+):** marginal gains, better build and support\n\n## 3. The Feature Checklist\n\nRate each candidate on the features that actually matter to you:\n\n| Feature | Must-have? | Product X | Product Y |\n|---------|-----------|-----------|-----------|\n| Fast charging | Yes | ✅ | ✅ |\n| App control | Nice to have | ✅ | ❌ |\n| Offline mode | Yes | ❌ | ✅ |\n\n## 4. Final Recommendation\n\nGive one clear pick per budget tier, then link to your full reviews:\n\n- Best overall: [Product X review](/article/example-review-premium-product-x)\n- Best budget: your pick here\n- Best premium: your pick here\n\n---\n\nDuplicate this file as a starting point for every new guide.",
+    "author": "Pounds 4 Less Team",
+    "featuredImage": "https://images.unsplash.com/photo-1553531889-56cc480ac5cb?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxzdXBlcm1hcmtldCUyMHNob3BwaW5nfGVufDB8MHx8fDE3OTY5MTczNjV8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The spending rule nobody teaches: some categories reward splurging, others punish it. Ten everyday products where the budget option is the objectively smart buy.",
+    "content": "# Cheap vs Expensive: 10 Products Where Budget Wins\n\nSpending more is sometimes investment and sometimes theatre. The skill is knowing which is which. After years of testing both ends of the price spectrum, here are ten categories where the budget option is simply the correct buy.\n\n## The Budget-Wins List\n\n1. **Baking staples** — flour, sugar, tinned tomatoes. Blind tests can't reliably tell them apart; the chemistry doesn't care about branding.\n2. **Cleaning basics** — bleach, white vinegar, bicarbonate, washing-up liquid. The premium cleaners mostly repackage these with fragrance and confidence.\n3. **Paracetamol & ibuprofen** — identical active compound, identical dose. The packet premium is purely emotional.\n4. **Kitchen foil & cling film** — buy the mid tier by thickness, not the brand.\n5. **Salt & pepper** — unless you're grinding onto finished dishes for guests, the difference vanishes in cooking.\n6. **HDMI cables & basic phone chargers** — digital signal + safety-certified basics = no audible/visible difference. (Fast-charge bricks are the exception — buy certified.)\n7. **Notebooks for school/work** — the expensive one doesn't write the report.\n8. **Bedroom basics for kids** — they will destroy it. Buy replaceable.\n9. **Vases, candles, picture frames** — decorative glass and MDF don't know what they cost.\n10. **Reading glasses** (standard strengths) — a £5 certified pair beats a £90 pair at being reading glasses.\n\n## Where the Opposite Is True\n\nFair's fair — the splurge genuinely earns its price on: **shoes you walk in daily, your mattress, kitchen knives (two good ones), tools used weekly, and a chair you sit in for eight hours.** The pattern: anything between your body and gravity, or anything with moving parts you rely on.\n\n## The Rule That Generates the List\n\n> Buy function where the function is finished, buy quality where the function degrades.\n\nA tin of tomatoes can't be more tomato. A shoe can absolutely be less shoe by month six. Price follows durability and comfort — pay for those, and for nothing else.\n\n## The Compounding Bit\n\nRedirecting just the ten categories above to their budget versions frees £500–800 a year for the average household — which, pointed at the *actual* quality categories, buys the good shoes *and* the good mattress sooner. That's the whole philosophy of this site, in one paragraph.\n\n---\n\n*Cover photo: Photo by Boxed Water Is Better on Unsplash*",
+    "rating": 4.3,
     "pinned": false
   }
 ]
