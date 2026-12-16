@@ -6,7 +6,7 @@ category: "shopping-hacks"
 author: "Pounds 4 Less Team"
 date: "2026-12-02"
 tags: ["psychology", "supermarket", "hacks"]
-featuredImage: "https://images.unsplash.com/photo-1607083206968-13611e3d76db?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxzYWxlJTIwc2hvcHBpbmclMjBkaXNjb3VudHxlbnwwfDB8fHwxNzk2OTIxOTE0fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/shopping-hacks/seed_d8fd625456.jpg"
 ---
 
 # 12 Supermarket Tricks and Their Countermoves

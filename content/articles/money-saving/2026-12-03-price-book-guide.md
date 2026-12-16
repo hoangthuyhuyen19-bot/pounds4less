@@ -6,7 +6,7 @@ category: "money-saving"
 author: "Pounds 4 Less Team"
 date: "2026-12-03"
 tags: ["price book", "groceries", "saving", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxzaG9wcGluZyUyMGJhZ3MlMjBidWRnZXR8ZW58MHwwfHx8MTc5NjkxODkzMnww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/money-saving/seed_67048e33fa.jpg"
 ---
 
 # The Art of the Price Book: Know Your Real Prices

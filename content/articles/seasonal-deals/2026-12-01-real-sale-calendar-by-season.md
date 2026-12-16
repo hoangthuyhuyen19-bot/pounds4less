@@ -6,7 +6,7 @@ category: "seasonal-deals"
 author: "Pounds 4 Less Team"
 date: "2026-12-01"
 tags: ["sales", "calendar", "deals", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1580828343064-fde4fc206bc6?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxzYWxlJTIwc2hvcHBpbmclMjBkaXNjb3VudHxlbnwwfDB8fHwxNzk2OTIxOTE0fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/seasonal-deals/seed_5a6045ee6f.jpg"
 ---
 
 # The Real Sale Calendar: Genuine Deals by Season

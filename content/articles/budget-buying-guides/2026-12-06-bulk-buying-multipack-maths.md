@@ -7,7 +7,7 @@ author: "Pounds 4 Less Team"
 date: "2026-12-06"
 tags: ["bulk buying", "unit price", "guide", "savings"]
 rating: 4.1
-featuredImage: "https://images.unsplash.com/photo-1760565030346-4b947220fe3a?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHw0fHxzaG9wcGluZyUyMGJhZ3MlMjBidWRnZXR8ZW58MHwwfHx8MTc5NjkxODkzMnww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/budget-buying-guides/seed_18d50fbc2f.jpg"
 ---
 
 # Bulk Buying: The Maths of the Multipack

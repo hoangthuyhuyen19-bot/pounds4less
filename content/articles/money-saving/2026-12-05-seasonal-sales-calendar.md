@@ -6,7 +6,7 @@ category: "money-saving"
 author: "Pounds 4 Less Team"
 date: "2026-12-05"
 tags: ["sales", "calendar", "deals", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwzfHxzaG9wcGluZyUyMGJhZ3MlMjBidWRnZXR8ZW58MHwwfHx8MTc5NjkxODkzMnww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/money-saving/seed_e46c1bc763.jpg"
 ---
 
 # The Seasonal Sales Calendar: When Things Are Actually Cheapest

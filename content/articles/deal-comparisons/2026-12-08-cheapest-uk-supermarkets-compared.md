@@ -7,7 +7,7 @@ author: "Pounds 4 Less Team"
 date: "2026-12-08"
 tags: ["supermarket", "comparison", "groceries", "savings"]
 rating: 4.5
-featuredImage: "https://images.unsplash.com/photo-1670684684445-a4504dca0bbc?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxzdXBlcm1hcmtldCUyMHNob3BwaW5nfGVufDB8MHx8fDE3OTY5MTczNjV8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/deal-comparisons/seed_0378ac3508.jpg"
 pinned: true
 ---
 
