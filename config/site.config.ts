@@ -18,35 +18,34 @@ export const siteConfig: SiteConfig = {
       id: 'category-1',
       name: 'Deal Comparisons',
       slug: 'deal-comparisons',
-      description: 'Deal Comparisons articles and buying advice',
+      description: 'Supermarket prices and deals compared properly',
     },
     {
       id: 'category-2',
       name: 'Budget Buying Guides',
       slug: 'budget-buying-guides',
-      description: 'Budget Buying Guides articles and buying advice',
+      description: 'Buying well on a tight budget',
     },
     {
       id: 'category-3',
-      name: 'Money Saving Tips',
-      slug: 'money-saving',
-      description: 'Money Saving Tips articles and buying advice',
+      name: 'Best Budget Picks',
+      slug: 'best-budget-picks',
+      description: 'Cheapest options that are actually good',
     },
     {
       id: 'category-4',
-      name: 'Seasonal Deals',
-      slug: 'seasonal-deals',
-      description: 'Seasonal Deals articles and buying advice',
+      name: 'Money Saving',
+      slug: 'money-saving',
+      description: 'Household savings without the gimmicks',
     },
     {
       id: 'category-5',
-      name: 'Shopping Hacks',
+      name: 'Smart Shopping',
       slug: 'shopping-hacks',
-      description: 'Shopping Hacks articles and buying advice',
+      description: 'Shopping tactics that hold up',
     },
   ],
 };
-
 
 /** 分类 slug → 展示名（文章卡片/标签等处避免直接显示 slug） */
 export function categoryName(slug: string): string {

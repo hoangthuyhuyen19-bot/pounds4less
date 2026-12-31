@@ -1,59 +1,66 @@
-[
-  {
-    "slug": "deal-comparisons",
-    "name": "Deal Comparisons",
-    "keywords": [
-      "supermarket price comparison",
-      "cheapest supermarket uk",
-      "price comparison guide",
-      "where to buy cheap",
-      "deal hunting tips",
-      "price per unit guide"
-    ]
-  },
-  {
-    "slug": "budget-buying-guides",
-    "name": "Budget Buying Guides",
-    "keywords": [
-      "cheap vs expensive guide",
-      "budget buys worth it",
-      "value for money guide",
-      "cheapest way to buy",
-      "budget shopping tips",
-      "own brand vs branded"
-    ]
-  },
-  {
-    "slug": "money-saving",
-    "name": "Money Saving Tips",
-    "keywords": [
-      "save money on shopping",
-      "uk money saving tips",
-      "discount shopping guide",
-      "price tracking tips",
-      "seasonal sales calendar"
-    ]
-  },
-  {
-    "slug": "seasonal-deals",
-    "name": "Seasonal Deals",
-    "keywords": [
-      "january sales guide",
-      "black friday real deals",
-      "seasonal sale calendar",
-      "christmas deals guide",
-      "summer sale guide"
-    ]
-  },
-  {
-    "slug": "shopping-hacks",
-    "name": "Shopping Hacks",
-    "keywords": [
-      "supermarket tricks to avoid",
-      "shelf psychology explained",
-      "loyalty scheme hacks",
-      "yellow sticker timing guide",
-      "unit price shopping hack"
-    ]
-  }
-]
+{
+  "market": "UK",
+  "industry": "supermarket savings and budget shopping",
+  "rss_sources": [
+    "https://www.wisebread.com/feed",
+    "https://www.moneyunder30.com/feed",
+    "https://www.passionforsavings.com/feed/"
+  ],
+  "categories": [
+    {
+      "slug": "deal-comparisons",
+      "name": "Deal Comparisons",
+      "keywords": [
+        "supermarket price comparison",
+        "which supermarket is cheapest",
+        "deal vs deal comparison",
+        "multibuy value comparison",
+        "own brand vs branded comparison"
+      ]
+    },
+    {
+      "slug": "budget-buying-guides",
+      "name": "Budget Buying Guides",
+      "keywords": [
+        "budget shopping guide",
+        "cheapest way to buy groceries",
+        "budget meal planning guide",
+        "value shopping checklist",
+        "when cheap is false economy"
+      ]
+    },
+    {
+      "slug": "best-budget-picks",
+      "name": "Best Budget Picks",
+      "keywords": [
+        "best value groceries",
+        "best budget household items",
+        "best cheap staples",
+        "best value supermarket own brands",
+        "best budget family picks"
+      ]
+    },
+    {
+      "slug": "money-saving",
+      "name": "Money Saving",
+      "keywords": [
+        "household savings guide",
+        "cut grocery bill guide",
+        "loyalty scheme comparison",
+        "cashback worth it",
+        "saving on bills guide"
+      ]
+    },
+    {
+      "slug": "shopping-hacks",
+      "name": "Smart Shopping",
+      "keywords": [
+        "yellow sticker guide",
+        "unit price guide",
+        "shopping list strategy",
+        "bulk buying worth it",
+        "seasonal buying guide"
+      ]
+    }
+  ]
+}

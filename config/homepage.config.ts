@@ -23,8 +23,8 @@ export const homepageConfig = {
   },
 
   categoryMapping: {
-    destinations: ["deal","comparison"],
-    guides: ["budget","buying","money-saving"],
+    destinations: ["comparison","best-budget","deal"],
+    guides: ["guide","money-saving","shopping"],
   },
 
   autoDetection: {
@@ -34,27 +34,27 @@ export const homepageConfig = {
   },
 
   copy: {
-    heroSubtitle: 'Pay Less, Get More',
-    heroFallbackDescription: 'Price comparisons and budget buying guides for everyday shopping.',
-    heroCtaText: 'Compare Now',
+    heroSubtitle: 'Trusted Reviews & Honest Verdicts',
+    heroFallbackDescription: 'Independent reviews and comparisons from Pounds 4 Less.',
+    heroCtaText: 'Read The Review',
 
-    featuredEyebrow: 'Value',
-    featuredTitle: 'This Week’s Best Value',
+    featuredEyebrow: "What's Hot",
+    featuredTitle: 'Featured Reviews',
 
-    destinationsEyebrow: 'Compared',
-    destinationsTitle: 'Deal Comparisons',
-    destinationsSubtitle: 'Prices compared so you don’t have to',
+    destinationsEyebrow: 'Head-to-Head',
+    destinationsTitle: 'Comparisons & Verdicts',
+    destinationsSubtitle: 'Budget Buying Guides tested side by side, priced honestly',
 
-    guidesEyebrow: 'Save',
-    guidesTitle: 'Budget Buying Guides',
+    guidesEyebrow: 'Decide',
+    guidesTitle: 'Buying Guides',
 
     latestEyebrow: 'Fresh',
-    latestTitle: 'Latest Savings',
+    latestTitle: 'Latest Reviews & Comparisons',
 
-    emptyStateTitle: 'Counting The Pennies',
-    emptyStateDescription: 'Fresh price comparisons are at the checkout.',
+    emptyStateTitle: 'Reviews In Progress',
+    emptyStateDescription: 'Our review bench is working on the next batch of comparisons.',
 
-    newsletterTitle: 'Save Every Week',
-    newsletterDescription: 'Price drops and budget picks in your inbox',
+    newsletterTitle: 'Don\'t Buy The Wrong One',
+    newsletterDescription: 'Weekly verdicts, price checks and new comparisons',
   },
 };
